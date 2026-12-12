@@ -1,0 +1,121 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "laptop",
+      "price": 1000,
+      "category": "electronics"
+    },
+    {
+      "id": "2",
+      "name": "phone",
+      "price": 500,
+      "category": "electronics"
+    },
+    {
+      "id": "3",
+      "name": "shirt",
+      "price": 50,
+      "category": "clothing"
+    },
+    {
+      "name": "shirt",
+      "price": 500,
+      "category": "clothes",
+      "id": "FKi2cTRSmEo"
+    },
+    {
+      "name": "jeans",
+      "price": 700,
+      "category": "clothes",
+      "id": "SZCbQnYZW8Q"
+    },
+    {
+      "name": "jacket",
+      "price": 1000,
+      "category": "clothes",
+      "id": "MVyq7oAC0bE"
+    },
+    {
+      "name": "pant",
+      "price": 500,
+      "category": "clothes",
+      "id": "PxOfY13igkI"
+    },
+    {
+      "name": "pant",
+      "price": 500,
+      "category": "clothes",
+      "id": "XpZ_5jnw3-g"
+    },
+    {
+      "name": "pant",
+      "price": 500,
+      "category": "clothes",
+      "id": "irddQlYXjKc"
+    },
+    {
+      "name": "pant",
+      "price": 500,
+      "category": "clothes",
+      "id": "oOrhe6DwgTE"
+    },
+    {
+      "name": "",
+      "price": 0,
+      "category": "",
+      "id": "smkKjSex574"
+    },
+    {
+      "name": "hoodie",
+      "price": 1000,
+      "category": "clothes",
+      "id": "7TtcSK02w5A"
+    },
+    {
+      "name": "shoes",
+      "price": 500,
+      "category": "clothes",
+      "id": "_vev-1T61uI"
+    }
+  ],
+  "students": [
+    {
+      "id": "1",
+      "name": "Roronoa Zoro",
+      "age": 20,
+      "major": "Computer Science"
+    },
+    {
+      "id": "2",
+      "name": "Messi Lionel",
+      "age": 22,
+      "major": "Mathematics"
+    },
+    {
+      "id": "3",
+      "name": "satyam thapa",
+      "age": 21,
+      "major": "Physics"
+    },
+    {
+      "id": "4",
+      "name": "Arjun Nair",
+      "age": 21,
+      "major": "English"
+    },
+    {
+      "id": "5",
+      "name": "Pritam kewte",
+      "age": 22,
+      "major": "History"
+    },
+    {
+      "id": "6",
+      "name": "Harish Jadhav",
+      "age": 23,
+      "major": "Economics"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
